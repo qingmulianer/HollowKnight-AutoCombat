@@ -1,0 +1,16 @@
+# 编译产物 / 发布包（请通过 GitHub Releases 分发）
+*.dll
+*.zip
+*.nupkg
+
+# 第三方构建工具集（roslyn 编译器等，体积大，不属于源码）
+roslyn/
+backup/
+
+# 系统 / 编辑器临时文件
+*.log
+.DS_Store
+Thumbs.db
+
+# 本地工具脚本（不上传）
+*.bat

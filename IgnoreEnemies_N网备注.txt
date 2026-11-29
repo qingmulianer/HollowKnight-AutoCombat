@@ -1,0 +1,63 @@
+IgnoreEnemies 设置说明 / IgnoreEnemies Setting Notes
+============================================================
+
+
+【中文】
+
+IgnoreEnemies（忽略名单）
+
+自动攻击会跳过这个列表里的敌人。默认值：
+
+Acid Flyer,Crystal Crawler,Crystallised Lazer Bug,Mines Crawler,Garpede,Durandoo,Ooma,Uoma,Jelly Crawler,Jellyfish,Charged Lumafly,Goam,Revek,Wingmould,Void Tendrils
+
+为什么要忽略这些怪
+
+这些怪要么骨钉打不动、要么只能当下劈跳板、要么打了会伤到自己：
+
+- Acid Flyer（杜兰达）：壳打不动，绿色之径用来跳过荆棘的踏板。
+- Crystal Crawler / Crystallised Lazer Bug（水晶爬虫系）：免疫物理攻击，骨钉砍不动，只能用法术或特定护符杀。
+- Mines Crawler（晶刺螨）：伸刺时骨钉无效，下劈会把你弹进尖刺。
+- Garpede（深渊大蜈蚣）：无法伤害，拿容器碎片必须踩它跳。
+- Durandoo（杜兰多）：酸液池装甲怪，壳不能下劈。
+- Ooma（大水母）/ Uoma（小水母）：Ooma 被打会炸出追踪核心，造成 2 格伤害；Uoma 一并忽略。
+- Charged Lumafly、Goam、Revek、Wingmould、Void Tendrils：无法被伤害的敌人。
+- Jelly Crawler、Jellyfish：水母类预留项，防止同类怪被误伤。
+
+其中 Acid Flyer、Crystal Crawler、Crystallised Lazer Bug、Mines Crawler 已由游戏日志实测确认生效；其余为按资料加入的预防项，未逐一实测。
+
+怎么修改
+
+按 F1 打开 Configuration Manager → AutoCombat → General → IgnoreEnemies，用逗号分隔填写。名字只需写一段即可匹配，大小写、空格下划线都不影响，也兼容 (1)、(Clone) 这类后缀。改完立即生效，不用重启游戏。想恢复默认点右侧 Reset。想让某只怪重新被攻击，把它对应那段删掉即可。
+
+提醒：忽略的敌人只是不作为自动攻击的目标；如果你正在打旁边另一只怪，骨钉的挥砍范围仍可能顺带扫到它。取消对晶刺螨或水母的忽略后，自动攻击可能白砍，甚至触发爆炸或被弹飞，请自行权衡。
+
+
+
+【English】
+
+IgnoreEnemies
+
+The mod will skip auto-attacking any enemy whose name appears in this list. Default value:
+
+Acid Flyer,Crystal Crawler,Crystallised Lazer Bug,Mines Crawler,Garpede,Durandoo,Ooma,Uoma,Jelly Crawler,Jellyfish,Charged Lumafly,Goam,Revek,Wingmould,Void Tendrils
+
+Why these enemies are ignored
+
+These enemies are either immune to the Nail, only useful as pogo platforms, or harmful to attack:
+
+- Acid Flyer (Duranda): its shell cannot be damaged; used as a pogo platform over thorns in Greenpath.
+- Crystal Crawler / Crystallised Lazer Bug: immune to physical attacks, so the Nail cannot kill them; spells or specific charms are required.
+- Mines Crawler (Shardmite): its extended spikes are Nail-immune and pogo-bounce you into hazards.
+- Garpede: cannot be damaged; Nail-bouncing off it is required to reach a Vessel Fragment.
+- Durandoo: armoured acid-pool enemy whose shell cannot be pogoed.
+- Ooma / Uoma: hitting Ooma releases a homing explosive core that deals 2 masks of damage; Uoma is included as well.
+- Charged Lumafly, Goam, Revek, Wingmould, Void Tendrils: enemies that cannot be damaged.
+- Jelly Crawler, Jellyfish: placeholder entries for jellyfish-type enemies, to avoid similar mistakes.
+
+Acid Flyer, Crystal Crawler, Crystallised Lazer Bug and Mines Crawler were confirmed by in-game logs. The rest were added from reference data and have not been individually tested.
+
+How to edit
+
+Press F1 to open Configuration Manager → AutoCombat → General → IgnoreEnemies. Separate entries with commas. Only a fragment of the name is required; capitalisation and spaces/underscores do not matter, and suffixes such as (1) or (Clone) are handled. Changes take effect immediately, without restarting the game. Press Reset to restore the default. To let the mod attack an enemy again, remove its entry from the list.
+
+Note: Ignoring an enemy only stops it from being selected as a target. If you are attacking a different enemy nearby, the Nail's swing can still hit the ignored one by accident. Removing Mines Crawler or the jellyfish from the list means the mod may waste swings on them or trigger explosions / get bounced into hazards, so use at your own risk.

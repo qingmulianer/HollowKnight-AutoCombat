@@ -1,0 +1,23 @@
+## Changelog v1.0.4
+
+- Fixed: Crystal Crawler-type enemies were not actually ignored. In-game their GameObject names are the display names (such as `Crystal Crawler`, `Crystallised Lazer Bug`, `Mines Crawler`), not the internal codes the previous list used. This version matches the real names and migrates the old config value automatically, so no manual edit is needed.
+- Added: `Mines Crawler` (Shardmite) to the ignore list — its extended spikes make it nail-immune and pogo-bounce you into hazards.
+- Fixed: a "Object reference not set" error could repeat every frame after a scene change; it is now logged once instead of flooding the log.
+
+## Changelog v1.0.3
+
+- Added: the mod now skips enemies that are not worth attacking, such as ones you only use as platforms to pogo over (Duranda, Crystal Crawler, Garpede, Durandoo), ones your nail cannot damage (Charged Lumafly, Goam, Revek, and others), and jellyfish that explode and chase you when hit (both the big Ooma and the small Uoma). No more slashing at these by mistake, and no more getting blown up by a jellyfish you attacked yourself.
+- These enemies are listed in a setting called `IgnoreEnemies`, already filled in for you. If you find another enemy that should be skipped, just add its name to the list. You only need part of the name, and capital letters and spaces/underscores do not matter. Clear the setting to go back to attacking everything.
+- Improved: with Debug turned on, the log now shows ignored=True/False for each enemy, so you can read the name from the log and add it to the list if something is still being attacked.
+
+## Changelog v1.0.2
+
+- Fixed: empty swings in the third Colosseum trial (Trial of the Fool) when no enemies were visible on screen. Trial scenes pre-spawn dormant enemies whose HealthManager stays active with hp>0 while their collider is disabled and no body is present. The old target check relied only on hp and death state, so it treated these objects as valid targets and kept slashing at empty air (side, up and down slashes). Enemies without an enabled collider are now skipped.
+- Added: a Debug config option. When enabled, the log records detected enemies and every attack's direction, target, hp and state to help diagnose issues.
+
+## Changelog v1.0.1
+
+- Fixed: hero-death and enemy-death checks shared the same cached field. Separated them into two fields; no behaviour change in normal play, but removes a latent reflection error.
+- Fixed: attack range was cached on first use, so swapping range charms mid-session did not update detection. Range is now recalculated every frame.
+- Fixed: added exception handling around the enemy death API call and the main update loop, so an unexpected error no longer interrupts the mod.
+- No functional changes to combat behaviour, range values, or controls.
